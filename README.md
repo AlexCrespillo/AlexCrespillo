@@ -23,6 +23,7 @@ My thesis follows hydrological drought through the river network in four steps, 
 ### Selected publications
 
 - **Crespillo López, A.**, Vicente-Serrano, S. M., Gimeno, L. (2026). Tracking hydrological drought propagation in river networks: an event-based framework. *Journal of Hydrology*, 680, 136544. [doi:10.1016/j.jhydrol.2026.136544](https://doi.org/10.1016/j.jhydrol.2026.136544)
+- Pérez-Pajuelo, D., Vicente-Serrano, S. M., Halifa-Marín, A., et al., including **Crespillo, A.** (2026). Statistical association of atmospheric circulation indices and seasonal precipitation variability in the Mediterranean Basin (1951–2020). *International Journal of Climatology*, e70673. [doi:10.1002/joc.70673](https://doi.org/10.1002/joc.70673)
 - Vicente-Serrano, S. M., et al., including **Crespillo, A.** (2026). Non-stationary dry-spell hazard probabilities for Spain. *International Journal of Climatology*, e70393. [doi:10.1002/joc.70393](https://doi.org/10.1002/joc.70393)
 - Vicente-Serrano, S. M., et al., including **Crespillo, A.** (2025). Developing science-informed maps and climate service for extreme rainfall in Spain. *Natural Hazards*, 121, 23281–23302. [doi:10.1007/s11069-025-07731-0](https://doi.org/10.1007/s11069-025-07731-0)
 
